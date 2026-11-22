@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1795086196 source:c:\users\student\downloads\compiler_61585\final\compiler___lab_1___final\testworld.cpp
+	<iostream>
+	<string>
+
+1795086295 source:c:\users\student\downloads\compiler_61585\final\compiler___lab_1___final\main.cpp
+	<iostream>
+	<string>
+
